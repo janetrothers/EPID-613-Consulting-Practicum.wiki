@@ -1,20 +1,17 @@
-* 25 Aug - Introduction, Ground rules, Consulting process, Ideals
-* 1 Sept - Reproducible reports, Communications, Meetings 
-* 8 Sept - Anatomy of a Study - [Urquhart, 1981]
-* 15 Sept - Negotiating, Communicating Statistics
-* 22 Sept - Difficult Situations, Resolution
-* 29 Sept - Sample Size and Statistics Rules of Thumb - [Van Belle]
-* 6 Oct - Measurement in Clinical Trials - [Senn and Julious]
-* 13 Oct - Design of Observational Studies - [Rubin, 2007]
-* 20 Oct - Split-plot, Repeated Measures
-* 27 Oct - Reproducible Research - [Stodden, Baggerly and Coombes]
-* 3 Nov - "Small Data" Problems
-* 10 Nov - Likelihood Principle and Interim Analysis
-* 17 Nov - "To P, or not to P" 
-* 24 Nov - Special Catch-up session
-* 1 Dec - Predictive Inference
-
-- Data Management Basics
-- Graphical Data Analysis
-- Predictive Models
-- Bayesian Adaptive Experiments
+* 12 Jan - Introduction, Ground rules, Consulting process, Ideals
+* 19 Jan - Team alpha presents; Discussion 
+* 26 Jan - Team omega presents; Discussion
+*  2 Feb - Team alpha presents; Discussion 
+*  9 Feb - Team omega presents; Discussion
+* 16 Feb - Team alpha presents; Discussion 
+* 23 Feb - Team omega presents; Discussion
+*  2 Mar - Team alpha presents; Discussion 
+*  9 Mar - Spring break
+* 16 Mar - Team omega presents; Discussion
+* 23 Mar - Team alpha presents; Discussion 
+* 30 Mar - Team omega presents; Discussion
+*  6 Apr - Team alpha presents; Discussion 
+* 13 Apr - Team omega presents; Discussion
+* 20 Apr - Team alpha presents; Discussion
+* 27 Apr - Team omega presents; Discussion
+* 04 May - Team alpha presents; Discussion
