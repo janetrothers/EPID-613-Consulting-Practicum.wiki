@@ -1,5 +1,5 @@
 
 # Consulting Meetings
-* Fri 14 Jan Sept 1:00 - **Client 1** - Team alpha
+* Day of week, date, time TBD - **Client 1** - Team alpha
 ***
 etc
