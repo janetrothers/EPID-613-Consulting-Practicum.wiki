@@ -1,13 +1,10 @@
 # Consulting Teams
 
-## TBD
 ### Team Alpha
-* TBD
-* TBD
-* TBD
+* Jacob Maibach
+* Yucong Tian
 
 ### Team Omega
-* TBD
-* TBD
-* TBD
+* Shen Liu
+* German Soto
 
