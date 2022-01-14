@@ -1,7 +1,7 @@
 
 # Consulting Meetings
-* Friday, Jan 21, 10am - **Client 1** - Jacob & Yucong
-* Monday, Jan 24, 2pm - **Client 2** - Shen & German
+* Friday, Jan 21, 10am - **Seth McCombie** - Jacob & Yucong
+* Monday, Jan 24, 2pm - **Michael Plank** - Shen & German
 ***
 * Friday, Feb 4, 10am - **TBD** - Jacob & Yucong
 * Monday, Feb 7, 2pm - **TBD** - Shen & German
