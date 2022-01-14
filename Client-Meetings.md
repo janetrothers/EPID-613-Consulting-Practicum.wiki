@@ -1,6 +1,25 @@
 
 # Consulting Meetings
-* Day of week, date, time TBD - **Client 1** - Team alpha
-* Day of week, date, time TBD - **Client 2** - Team omega
+* Friday, Jan 21, 10am - **Client 1** - Jacob & Yucong
+* Monday, Jan 24, 2pm - **Client 2** - Shen & German
 ***
-etc
+* Friday, Feb 4, 10am - **TBD** - Jacob & Yucong
+* Monday, Feb 7, 2pm - **TBD** - Shen & German
+***
+* Friday, Feb 18, 10am - **TBD** - Jacob & Yucong
+* Monday, Feb 21, 2pm - **TBD** - Shen & German
+***
+* Friday, Mar 4, 10am - **TBD** - Jacob & Yucong
+***
+* Spring Break
+***
+* Monday, Mar 14, 2pm - **TBD** - Shen & German
+***
+* Friday, Mar 25, 10am - **TBD** - Jacob & Yucong
+* Monday, Mar 28, 2pm - **TBD** - Shen & German
+***
+* Friday, Apr 8, 10am - **TBD** - Jacob & Yucong
+* Monday, Apr 11, 2pm - **TBD** - Shen & German
+***
+* Friday, Apr 22, 10am - **TBD** - Jacob & Yucong
+* Monday, Apr 25, 2pm - **TBD** - Shen & German
