@@ -1,13 +1,13 @@
 
 # Consulting Meetings
-* Friday, Jan 21, 10am - **Seth McCombie, [meeting link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
-* Monday, Jan 24, 2pm - **Michael Plank, [meeting link](https://arizona.zoom.us/j/81335845340)** - Shen & German
+* Friday, Jan 21, 10am - **Seth McCombie, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
+* Monday, Jan 24, 2pm - **Michael Plank, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
-* Friday, Feb 4, 10am - **TBD, [meeting link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
-* Monday, Feb 7, 2pm - **TBD, [meeting link](https://arizona.zoom.us/j/81335845340)** - Shen & German
+* Friday, Feb 4, 10am - **TBD, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
+* Monday, Feb 7, 2pm - **TBD, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
-* Friday, Feb 18, 10am - **TBD, [meeting link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
-* Monday, Feb 21, 2pm - **TBD, [meeting link](https://arizona.zoom.us/j/81335845340)** - Shen & German
+* Friday, Feb 18, 10am - **TBD, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
+* Monday, Feb 21, 2pm - **TBD, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
 * Friday, Mar 4, 10am - **TBD** - Jacob & Yucong
 ***
