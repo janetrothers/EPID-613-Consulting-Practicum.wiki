@@ -1,10 +1,10 @@
 # Consulting Teams
 
-### Team Alpha
+### Team Alpha (Fridays)
 * Jacob Maibach
 * Yucong Tian
 
-### Team Omega
+### Team Omega (Mondays)
 * Shen Liu
 * German Soto
 
