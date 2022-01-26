@@ -7,7 +7,7 @@
 * Monday, Feb 7, 2pm - **Stefan Popp, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
 * Friday, Feb 18, 10am - **TBD, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
-* Monday, Feb 21, 2pm - **TBD, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
+* Monday, Feb 21, 2pm - **Megan Figueroa, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
 * Friday, Mar 4, 10am - **TBD** - Jacob & Yucong
 ***
