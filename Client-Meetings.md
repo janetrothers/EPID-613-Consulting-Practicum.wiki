@@ -13,7 +13,7 @@
 ***
 * Spring Break
 ***
-* Monday, Mar 14, 2pm - **Slade Smith** - Shen & German
+* Monday, Mar 14, 2pm - **Slade Smith & Kirin Goff, [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Mar 25, 10am - **TBD** - Jacob & Yucong
 * Monday, Mar 28, 2pm - **TBD** - Shen & German
