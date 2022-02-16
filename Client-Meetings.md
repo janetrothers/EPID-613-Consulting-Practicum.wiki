@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Friday, Jan 21, 10am - **Seth McCombie, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
+* Friday, Jan 21, 10am - **Seth McCombie, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong **Completed**
 * Monday, Jan 24, 2pm - **Michael Plank, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
 * Friday, Feb 4, 10am - **Alex Tucci, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
