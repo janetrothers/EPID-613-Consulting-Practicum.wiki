@@ -16,7 +16,7 @@
 * Monday, Mar 14, 2pm - **Slade Smith & Kirin Goff, [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Mar 25, 10am - **Pablo Hernandez** - Jacob & Yucong
-* Monday, Mar 28, 2pm - **Nick Christopher** - Shen & German
+* Monday, Mar 28, 2pm - **Nick Christopher [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Apr 8, 10am - **TBD** - Jacob & Yucong
 * Monday, Apr 11, 2pm - **TBD** - Shen & German
