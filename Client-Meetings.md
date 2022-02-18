@@ -3,7 +3,7 @@
 * Friday, Jan 21, 10am - **Seth McCombie, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong - **Completed**
 * Monday, Jan 24, 2pm - **Michael Plank, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
-* Friday, Feb 4, 10am - **Alex Tucci, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
+* Friday, Feb 4, 10am - **Alex Tucci, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong - **No report**
 * Monday, Feb 7, 2pm - **Stefan Popp, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
 ***
 * Friday, Feb 18, 10am - **Bernadette Cornelison, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
@@ -16,7 +16,7 @@
 * Monday, Mar 14, 2pm - **Slade Smith & Kirin Goff, [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Mar 25, 10am - **Pablo Hernandez** - Jacob & Yucong
-* Monday, Mar 28, 2pm - **TBD** - Shen & German
+* Monday, Mar 28, 2pm - **Nick Christopher** - Shen & German
 ***
 * Friday, Apr 8, 10am - **TBD** - Jacob & Yucong
 * Monday, Apr 11, 2pm - **TBD** - Shen & German
