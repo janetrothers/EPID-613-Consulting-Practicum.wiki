@@ -21,5 +21,5 @@
 * Friday, Apr 8, 10am - **Jeanette Domask  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
 * Monday, Apr 11, 2pm - **TBD [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
-* Friday, Apr 22, 10am - **TBD  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
+* Friday, Apr 22, 10am - **Kimberly Peace-Tukey  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
 * Monday, Apr 25, 2pm - **TBD [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
