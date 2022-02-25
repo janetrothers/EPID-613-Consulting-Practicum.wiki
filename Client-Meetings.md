@@ -19,7 +19,7 @@
 * Monday, Mar 28, 2pm - **Nick Christopher [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Apr 8, 10am - **Jeanette Domask  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
-* Monday, Apr 11, 2pm - **TBD [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
+* Monday, Apr 11, 2pm - **Karen Lesser [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Apr 22, 10am - **Kimberly Peace-Tuskey  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
 * Monday, Apr 25, 2pm - **TBD [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
