@@ -4,7 +4,8 @@
 * Monday, Jan 24, 2pm - **Michael Plank, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German - **Completed**
 ***
 * Friday, Feb 4, 10am - **Alex Tucci, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong - **No report**
-* Monday, Feb 7, 2pm - **Stefan Popp, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
+* Monday, Feb 7, 2pm - **Stefan Popp, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German - **Completed**
+
 ***
 * Friday, Feb 18, 10am - **Bernadette Cornelison, [zoom link](https://arizona.zoom.us/j/82912527123)** - Jacob & Yucong
 * Monday, Feb 21, 2pm - **Megan Figueroa, [zoom link](https://arizona.zoom.us/j/81335845340)** - Shen & German
