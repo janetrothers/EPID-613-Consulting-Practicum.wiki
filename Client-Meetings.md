@@ -16,7 +16,7 @@
 ***
 * Monday, Mar 14, 2pm - **Slade Smith & Kirin Goff, [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German - **To be continued**
 ***
-* Friday, Mar 25, 10am - **Pablo Hernandez [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
+* Friday, Mar 25, 10am - **Pablo Hernandez [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong - **Last turn-around**
 * Monday, Mar 28, 2pm - **Slade Smith & Kirin Goff [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Apr 8, 10am - **Brandon Mayor [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
