@@ -16,11 +16,11 @@
 ***
 * Monday, Mar 14, 2pm - **Slade Smith & Kirin Goff, [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German - **To be continued**
 ***
-* Friday, Mar 25, 10am - **Pablo Hernandez [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong - **Last turn-around**
+* Friday, Mar 25, 10am - **Pablo Hernandez [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong - **Completed**
 * Monday, Mar 28, 2pm - **Slade Smith & Kirin Goff [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
 * Friday, Apr 8, 10am - **Brandon Mayor [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
 * Monday, Apr 11, 2pm - **Karen Lesser [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
 ***
-* Friday, Apr 22, 10am - **Kimberly Peace-Tuskey  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong
-* Monday, Apr 25, 2pm - **Bernadette Cornelison [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German
+* Friday, Apr 22, 10am - **Kimberly Peace-Tuskey  [zoom link](https://arizona.zoom.us/j/89267543563)** - Jacob & Yucong - **Canceled**
+* Monday, Apr 25, 2pm - **Bernadette Cornelison [zoom link](https://arizona.zoom.us/j/86858024143)** - Shen & German - **Canceled**
