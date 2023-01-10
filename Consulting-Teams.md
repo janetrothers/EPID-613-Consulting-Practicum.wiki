@@ -1,5 +1,3 @@
-# Consulting Teams
-
 ### Team Alpha (Thursdays)
 * Ran Wei, ranwei@arizona.edu 
 * Sijia Liao, sijialiao@arizona.edu
