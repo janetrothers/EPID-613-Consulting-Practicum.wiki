@@ -1,10 +1,11 @@
 # Consulting Teams
 
-### Team Alpha (Fridays)
-* Jacob Maibach
-* Yucong Tian
+### Team Alpha (Thursdays)
+* Ran Wei, ranwei@arizona.edu 
+* Sijia Liao, sijialiao@arizona.edu
+* Yi Zhang, yizhang6@arizona.edu
 
 ### Team Omega (Mondays)
-* Shen Liu
-* German Soto
-
+* Hamza Butt, hamzabutt39@arizona.edu
+* Kaiwen Liu, kaiwenliu@arizona.edu
+* Yifan Zhang, yifanz1@arizona.edu
