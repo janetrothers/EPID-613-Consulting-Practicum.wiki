@@ -1,4 +1,4 @@
-Welcome to the EPID-613-Consulting-Practicum wiki!
+Welcome to the Stat 688b Consulting Practicum wiki!
 
 ***
 
