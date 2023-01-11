@@ -1,4 +1,4 @@
-# Welcome to the **Stat 688b** Consulting Practicum wiki!
+## Welcome to the **Stat 688** Consulting Practicum wiki!
 
 ***
 
