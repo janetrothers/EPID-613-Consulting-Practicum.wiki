@@ -1,6 +1,6 @@
 * Monday meetings zoom link: https://arizona.zoom.us/j/88560908834
 * Thursday meetings zoom link: https://arizona.zoom.us/j/81027420641
-* Passcode for *all* meetings: *688*
+* Passcode for **all** meetings: **688**
 
 ***
 * Thursday, Jan 19, 2pm - *Jose Goni* - Ran, Sijia & Yi
