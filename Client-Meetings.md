@@ -3,7 +3,7 @@
 #### Passcode for **all** meetings: **688**
 
 ***
-* Thursday, Jan 19, 2pm - *Jose Goni* - Ran, Sijia & Yi
+* Thursday, Jan 19, 2pm - *Chosen Obih* - Ran, Sijia & Yi
 * Monday, Jan 23, 3pm - **TBD** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Feb 2, 2pm - 
