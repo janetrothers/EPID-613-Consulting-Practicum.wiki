@@ -3,8 +3,8 @@
 #### Passcode for **all** meetings: **688**
 
 ***
-* Thursday, Jan 19, 2pm - *Chosen Obih* - Ran, Sijia & Yi
-* Monday, Jan 23, 3pm - *Holly Thomas* - Hamza, Kaiwen & Yifan
+* Thursday, Jan 19, 2pm - **Chosen Obih** - Ran, Sijia & Yi
+* Monday, Jan 23, 3pm - **Holly Thomas** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Feb 2, 2pm - **** - Ran, Sijia & Yi
 * Monday, Feb 6, 3pm - **** - Hamza, Kaiwen & Yifan
