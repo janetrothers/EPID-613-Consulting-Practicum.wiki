@@ -13,7 +13,7 @@
 * Monday, Feb 20, 3pm - **Jackie Leete** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Mar 2, 2pm - **Veronica Kraft** - Ran, Sijia & Yi
-* Monday, Mar 13, 3pm -  *Audrey Wadood* - Hamza, Kaiwen & Yifan
+* Monday, Mar 13, 3pm -  **Audrey Wadood** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Mar 23, 2pm - **Sangeetha Senthil Kumar** - Ran, Sijia & Yi
 * Monday, Mar 27, 3pm -  *Edwin Umanzor* - Hamza, Kaiwen & Yifan
