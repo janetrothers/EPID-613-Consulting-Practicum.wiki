@@ -7,7 +7,7 @@
 * Monday, Jan 23, 3pm - **Holly Thomas** - Hamza, Kaiwen & Yifan - **Completed**
 ***
 * Thursday, Feb 2, 2pm - **Collin Catalfamo** - Ran, Sijia & Yi - **Completed**
-* Monday, Feb 6, 3pm - **Sean Renfree** - Hamza, Kaiwen & Yifan
+* Monday, Feb 6, 3pm - **Sean Renfree** - Hamza, Kaiwen & Yifan - **Completed**
 ***
 * Thursday, Feb 16, 2pm -**Ashley Campbell** - Ran, Sijia & Yi
 * Monday, Feb 20, 3pm - **Jackie Leete** - Hamza, Kaiwen & Yifan
