@@ -16,7 +16,7 @@
 * Monday, Mar 13, 3pm -  **Audrey Wadood** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Mar 23, 2pm - **Sangeetha Senthil Kumar** - Ran, Sijia & Yi
-* Monday, Mar 27, 3pm -  *Edwin Umanzor* - Hamza, Kaiwen & Yifan
+* Monday, Mar 27, 3pm -  **Edwin Umanzor** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Apr 6, 2pm - **MaLinda Zimmerman-Cooney** - Ran, Sijia & Yi
 * Monday, Apr 10, 3pm - *Aubrey Bethel* - Hamza, Kaiwen & Yifan
