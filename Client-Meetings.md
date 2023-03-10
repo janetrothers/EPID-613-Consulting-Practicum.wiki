@@ -21,7 +21,7 @@
 * Thursday, Apr 6, 2pm - **MaLinda Zimmerman-Cooney** - Ran, Sijia & Yi
 * Monday, Apr 10, 3pm - *Aubrey Bethel* - Hamza, Kaiwen & Yifan
 ***
-* Thursday, Apr 20, 2pm - **** - Ran, Sijia & Yi
+* Thursday, Apr 20, 2pm - **Melissa Lynn** - Ran, Sijia & Yi
 * Monday, Apr 24, 3pm - **** - Hamza, Kaiwen & Yifan
 ***
 *Italicized client name indicates client has not yet sent background information.*
