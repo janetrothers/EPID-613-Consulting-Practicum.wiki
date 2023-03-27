@@ -12,7 +12,7 @@
 * Thursday, Feb 16, 2pm -**Ashley Campbell** - Ran, Sijia & Yi - **Completed**
 * Monday, Feb 20, 3pm - **Jackie Leete** - Hamza, Kaiwen & Yifan
 ***
-* Thursday, Mar 2, 2pm - **Veronica Kraft** - Ran, Sijia & Yi
+* Thursday, Mar 2, 2pm - **Veronica Kraft** - Ran, Sijia & Yi - **Completed**
 * Monday, Mar 13, 3pm -  **Audrey Wadood** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Mar 23, 2pm - **Sangeetha Senthil Kumar** - Ran, Sijia & Yi
