@@ -10,12 +10,12 @@
 * Monday, Feb 6, 3pm - **Sean Renfree** - Hamza, Kaiwen & Yifan - **Completed**
 ***
 * Thursday, Feb 16, 2pm -**Ashley Campbell** - Ran, Sijia & Yi - **Completed**
-* Monday, Feb 20, 3pm - **Jackie Leete** - Hamza, Kaiwen & Yifan
+* Monday, Feb 20, 3pm - **Jackie Leete** - Hamza, Kaiwen & Yifan - **Completed**
 ***
 * Thursday, Mar 2, 2pm - **Veronica Kraft** - Ran, Sijia & Yi - **Completed**
-* Monday, Mar 13, 3pm -  **Audrey Wadood** - Hamza, Kaiwen & Yifan
+* Monday, Mar 13, 3pm -  **Audrey Wadood** - Hamza, Kaiwen & Yifan - *Cancelled*
 ***
-* Thursday, Mar 23, 2pm - **Sangeetha Senthil Kumar** - Ran, Sijia & Yi
+* Thursday, Mar 23, 2pm - **Sangeetha Senthil Kumar** - Ran, Sijia & Yi - *Cancelled*
 * Monday, Mar 27, 3pm -  **Edwin Umanzor** - Hamza, Kaiwen & Yifan
 ***
 * Thursday, Apr 6, 2pm - **MaLinda Zimmerman-Cooney** - Ran, Sijia & Yi
