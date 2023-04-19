@@ -22,6 +22,6 @@
 * Monday, Apr 10, 3pm - **Aubrey Bethel** - Hamza, Kaiwen & Yifan  - **Completed**
 ***
 * Thursday, Apr 20, 2pm - **Melissa Lynn** - Ran, Sijia & Yi
-* Monday, Apr 24, 3pm - *Sarah Yates* - Hamza, Kaiwen & Yifan
+* Monday, Apr 24, 3pm - **Sarah Yates** - Hamza, Kaiwen & Yifan
 ***
 *Italicized client name indicates client has not yet sent background information.*
