@@ -1,7 +1,7 @@
-* 11 Jan - Introduction, Ground rules, Consulting process, Ideals
+* 10 Jan - Introduction, Ground rules, Consulting process, Ideals
 
-* 18 Jan - Updates on scheduling, prep for first consultation
+* 17 Jan - First consultation
 
-* 25 Jan to 03 May - Weekly Presentations & Discussion of Client Questions
+* 24 Jan to 01 May - Weekly Presentations & Discussion of Client Questions
 
-* 08 Mar - No class (spring break)    
+* 06 Mar - No class (spring break)    
