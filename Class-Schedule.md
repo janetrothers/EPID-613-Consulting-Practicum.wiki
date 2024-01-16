@@ -2,6 +2,6 @@
 
 * 17 Jan - First consultation
 
-* 24 Jan to 01 May - Weekly Presentations & Discussion of Client Questions
+* 24 Jan to 01 May - Consultations & Discussion of Client Questions
 
 * 06 Mar - No class (spring break)    
