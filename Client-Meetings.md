@@ -1,7 +1,10 @@
+# Consulting Meetings 
+Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode: 688)
 ***
+
 * Jan 17 (Wed), 2:30pm, BSRL 153 - **Brian Shaw** 
 * Jan 31 (Wed), 2:30pm, BSRL 153 - *Shelley Staples*
-* Feb 14 (Wed), 2:30pm, BSRL 153 - *Slade Smith*
+* Feb 14 (Wed), 2:30pm, via zoom - *Slade Smith*
 * Feb 28 (Wed), 2:30pm
 * Mar 20 (Wed), 2:30pm
 * Apr 1 (Wed), 2:30pm 
