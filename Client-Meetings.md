@@ -9,3 +9,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 * Mar 20 (Wed), 2:30pm
 * Apr 1 (Wed), 2:30pm 
 * Apr 15 (Wed), 2:30pm
+
+
+***
+*Client name in italics indicates project information has not yet been sent to team*
+
