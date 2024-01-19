@@ -1,5 +1,5 @@
 # Consulting Meetings 
-Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode: 688)
+Zoom link when needed by client: https://arizona.zoom.us/j/87216341229 (Passcode: 688)
 ***
 
 * Jan 17 (Wed), 2:30pm, BSRL 153 - **Brian Shaw** 
