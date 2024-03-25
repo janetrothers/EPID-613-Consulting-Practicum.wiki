@@ -8,7 +8,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/87216341229 (Passcode
 * Feb 28 (Wed), 2:30pm, via zoom - **Alejandro Vazquez**
 * Mar 20 (Wed), 2:30pm, via zoom - **Tazeen Ulhaque**
 * Apr 3 (Wed), 2:30pm, via zoom for all (conference room not available) - **Salma Patel**
-* Apr 17 (Wed), 2:30pm - **Kendra Coleman**
+* Apr 17 (Wed), 2:30pm, BSRL 153 - **Kendra Coleman**
 
 
 ***
